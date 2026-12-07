@@ -14,6 +14,7 @@ Question de l'utilisateur
 
 Traçage : Langfuse
 ```
+<img width="1067" height="717" alt="image" src="https://github.com/user-attachments/assets/898e96dd-41e5-43f3-92bc-96dc87f8b16d" />
 
 ## Fonctionnalités
 
